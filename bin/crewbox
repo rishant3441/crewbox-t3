@@ -1,0 +1,12 @@
+#!/usr/bin/env python3
+"""crewbox launcher: runs the crewbox package next to this folder."""
+import os
+import sys
+
+if sys.version_info < (3, 10):
+    sys.exit("crewbox needs Python 3.10 or newer.")
+sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.realpath(__file__))))
+
+from crewbox.cli import main  # noqa: E402
+
+sys.exit(main())

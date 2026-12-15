@@ -1,0 +1,6 @@
+reference/
+.env
+*.env
+node_modules/
+*:Zone.Identifier
+__pycache__/
